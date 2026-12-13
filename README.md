@@ -4,7 +4,7 @@ A responsive Netflix-inspired website built using **HTML, CSS, and Bootstrap 5**
 
 ## 🚀 Live Demo
 
-[View Live Website](YOUR_VERCEL_DEPLOYMENT_URL)
+[View Live Website](https://netflixclone-76p8.vercel.app/)
 
 ## 📸 Features
 
