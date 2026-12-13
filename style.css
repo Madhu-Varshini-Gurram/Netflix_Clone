@@ -1,0 +1,190 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #141414ec;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 590px;
+  object-fit: fill;
+  object-position: center;
+  filter: brightness(90%);
+}
+
+.carousel-item {
+  position: relative;
+}
+
+.carousel-caption {
+  position: absolute;
+  left: 8%;
+  right: auto;
+  bottom: 20%;
+  max-width: 550px;
+}
+
+.carousel-caption h1 {
+  font-size: 45px;
+}
+
+.carousel-caption p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.movie-section .movie,
+.movie-section .movie-poster {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 5px;
+  margin: 5px 0px;
+  transition: transform 0.3s ease;
+}
+
+.movie-section .movie:hover,
+.movie-section .movie-poster:hover {
+  transform: scale(1.03);
+}
+
+.movie-container {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding: 10px 5px 20px;
+}
+
+.watch-card {
+  cursor: pointer;
+}
+
+.watch-poster {
+  width: 250px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.watch-card .progress {
+  height: 4px;
+  background-color: #555;
+  margin-top: 5px;
+}
+
+.watch-card h6 {
+  font-size: 14px;
+}
+
+.movie-container::-webkit-scrollbar {
+  display: none;
+}
+
+.top10-container {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  padding: 10px 5px 20px;
+}
+
+.top10-container::-webkit-scrollbar {
+  display: none;
+}
+
+.top10-card {
+  position: relative;
+  min-width: 200px;
+  height: 260px;
+  cursor: pointer;
+}
+
+.top10-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.rank {
+  position: absolute;
+  left: -12px;
+  bottom: -10px;
+  font-size: 110px;
+  font-weight: bold;
+  color: #141414;
+  -webkit-text-stroke: 2px #ffffff;
+  z-index: 2;
+}
+
+.netflix-footer {
+  background-color: #141414;
+  padding: 60px 0 30px;
+  margin-top: 60px;
+}
+
+.netflix-footer a {
+  display: block;
+  color: #808080;
+  font-size: 14px;
+  margin-bottom: 15px;
+  text-decoration: none;
+}
+
+.netflix-footer a:hover {
+  text-decoration: underline;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 400px;
+  }
+
+  .carousel-caption {
+    left: 8%;
+    right: 8%;
+    bottom: 10%;
+  }
+
+  .carousel-caption h1 {
+    font-size: 28px;
+  }
+
+  .carousel-caption p {
+    font-size: 13px;
+  }
+
+  .carousel-caption .btn {
+    font-size: 14px;
+  }
+
+  /* Trending and Popular images */
+  .movie-section .movie,
+  .movie-section .movie-poster {
+    height: 300px;
+    object-fit: fill;
+  }
+
+  .watch-poster {
+    width: 180px;
+  }
+
+  .top10-card {
+    min-width: 160px;
+    height: 220px;
+  }
+}
+
+@media (max-width: 480px) {
+  .movie-section .movie,
+  .movie-section .movie-poster {
+    height: 200px;
+    object-fit: fill;
+  }
+}

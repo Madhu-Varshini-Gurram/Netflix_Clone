@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"
+          ><img
+            src="images/netflix-logo-netflix-icon-free-free-vector.jpg"
+            alt="Netflix Logo"
+            width="150"
+            height="70"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">TV Shows</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Movies</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">New & Popular</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">My List</a>
+            </li>
+          </ul>
+
+          <form class="d-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-section">
+      <div
+        id="carouselExample"
+        class="carousel slide container-fluid"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="images/1.jpg"
+              class="d-block w-100"
+              alt="Stranger Things Banner"
+            />
+
+            <div class="carousel-caption text-start">
+              <h1 class="fw-bold">Stranger Things</h1>
+              <p>
+                When a young boy disappears, a small town uncovers a mystery
+                involving secret experiments and supernatural forces.
+              </p>
+
+              <button class="btn btn-light btn-lg me-2">▶ Play</button>
+              <button class="btn btn-secondary btn-lg">ℹ More Info</button>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/banner-2.jpg" class="d-block w-100" alt="..." />
+            <div class="carousel-caption text-start">
+              <h1 class="fw-bold">Ozark</h1>
+              <p>
+                A financial adviser drags his family to the heart of the
+                Missouri Ozarks to launder money and establish a new identity.
+              </p>
+              <button class="btn btn-light btn-lg me-2">▶ Play</button>
+              <button class="btn btn-secondary btn-lg">ℹ More Info</button>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/banner-3.jpg" class="d-block w-100" alt="..." />
+            <div class="carousel-caption text-start">
+              <h1 class="fw-bold">Money Heist</h1>
+              <p>
+                An unusual group of robbers attempt to carry out the most
+                perfect robbery in Spanish history.
+              </p>
+              <button class="btn btn-light btn-lg me-2">▶ Play</button>
+              <button class="btn btn-secondary btn-lg">ℹ More Info</button>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/banner-4.jpg" class="d-block w-100" alt="..." />
+            <div class="carousel-caption text-start">
+              <h1 class="fw-bold">The Crown</h1>
+              <p>
+                The story of Queen Elizabeth II's reign and the events that
+                shaped the second half of the twentieth century.
+              </p>
+              <button class="btn btn-light btn-lg me-2">▶ Play</button>
+              <button class="btn btn-secondary btn-lg">ℹ More Info</button>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="images/banner-5.jpg" class="d-block w-100" alt="..." />
+            <div class="carousel-caption text-start">
+              <h1 class="fw-bold">Breaking Bad</h1>
+              <p>
+                A high school chemistry teacher diagnosed with cancer turns to
+                manufacturing and selling methamphetamine in order to secure his
+                family's future.
+              </p>
+              <button class="btn btn-light btn-lg me-2">▶ Play</button>
+              <button class="btn btn-secondary btn-lg">ℹ More Info</button>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExample"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="movie-section container-fluid mt-4">
+      <h2 class="text-white mb-3">Trending Now</h2>
+      <div class="row">
+        <div class="col-6 col-md-3 col-lg-2">
+          <img src="images/movie-1.jpg" class="img-fluid movie" alt="Movie 1" />
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+          <img src="images/movie-2.jpg" class="img-fluid movie" alt="Movie 2" />
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+          <img src="images/movie-3.jpg" class="img-fluid movie" alt="Movie 3" />
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <img src="images/movie-4.jpg" class="img-fluid movie" alt="Movie 4" />
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <img src="images/movie-5.jpg" class="img-fluid movie" alt="Movie 5" />
+        </div>
+        <div class="col-6 col-md-3 col-lg-2">
+          <img src="images/movie-6.jpg" class="img-fluid movie" alt="Movie 6" />
+        </div>
+      </div>
+    </section>
+
+    <section class="movie-section container-fluid mt-5">
+      <h2 class="text-white mb-3">Popular on Netflix</h2>
+
+      <div class="row g-3">
+        <div class="col-6 col-md-3 col-lg-2">
+          <img
+            src="images/popular-1.jpg"
+            class="img-fluid movie-poster"
+            alt="Popular Movie 1"
+          />
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+          <img
+            src="images/popular-2.jpg"
+            class="img-fluid movie-poster"
+            alt="Popular Movie 2"
+          />
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+          <img
+            src="images/popular-3.jpg"
+            class="img-fluid movie-poster"
+            alt="Popular Movie 3"
+          />
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+          <img
+            src="images/popular-4.jpg"
+            class="img-fluid movie-poster"
+            alt="Popular Movie 4"
+          />
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+          <img
+            src="images/popular-5.jpg"
+            class="img-fluid movie-poster"
+            alt="Popular Movie 5"
+          />
+        </div>
+
+        <div class="col-6 col-md-3 col-lg-2">
+          <img
+            src="images/popular-6.jpg"
+            class="img-fluid movie-poster"
+            alt="Popular Movie 6"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="movie-section container-fluid mt-4">
+      <h2 class="text-white mb-3">Continue Watching</h2>
+
+      <div class="movie-container">
+        <div class="watch-card">
+          <img src="images/watch-1.jpg" class="watch-poster" alt="Movie 1" />
+          <div class="progress">
+            <div class="progress-bar bg-danger" style="width: 65%"></div>
+          </div>
+          <h6 class="text-white mt-2">Dark Mystery</h6>
+        </div>
+
+        <div class="watch-card">
+          <img src="images/watch-2.jpg" class="watch-poster" alt="Movie 2" />
+          <div class="progress">
+            <div class="progress-bar bg-danger" style="width: 40%"></div>
+          </div>
+          <h6 class="text-white mt-2">Lost in Space</h6>
+        </div>
+
+        <div class="watch-card">
+          <img src="images/watch-3.jpg" class="watch-poster" alt="Movie 3" />
+          <div class="progress">
+            <div class="progress-bar bg-danger" style="width: 80%"></div>
+          </div>
+          <h6 class="text-white mt-2">The Last Kingdom</h6>
+        </div>
+
+        <div class="watch-card">
+          <img src="images/watch-4.jpg" class="watch-poster" alt="Movie 4" />
+          <div class="progress">
+            <div class="progress-bar bg-danger" style="width: 25%"></div>
+          </div>
+          <h6 class="text-white mt-2">Space Adventure</h6>
+        </div>
+      </div>
+    </section>
+
+    <section class="movie-section container-fluid mt-5">
+      <h2 class="text-white mb-3">Top 10 in India Today</h2>
+
+      <div class="top10-container">
+        <div class="top10-card">
+          <span class="rank">1</span>
+          <img src="images/top1.jpg" alt="Top Movie 1" />
+        </div>
+
+        <div class="top10-card">
+          <span class="rank">2</span>
+          <img src="images/top2.jpg" alt="Top Movie 2" />
+        </div>
+
+        <div class="top10-card">
+          <span class="rank">3</span>
+          <img src="images/top3.jpg" alt="Top Movie 3" />
+        </div>
+
+        <div class="top10-card">
+          <span class="rank">4</span>
+          <img src="images/top4.jpg" alt="Top Movie 4" />
+        </div>
+
+        <div class="top10-card">
+          <span class="rank">5</span>
+          <img src="images/top5.jpg" alt="Top Movie 5" />
+        </div>
+
+        <div class="top10-card">
+          <span class="rank">6</span>
+          <img src="images/top6.jpg" alt="Top Movie 6" />
+        </div>
+      </div>
+    </section>
+
+    <footer class="netflix-footer">
+      <div class="container">
+        <h5 class="text-white mb-4">Questions? Contact us.</h5>
+
+        <div class="row">
+          <div class="col-md-3 col-6">
+            <a href="#">FAQ</a>
+            <a href="#">Investor Relations</a>
+            <a href="#">Privacy</a>
+            <a href="#">Speed Test</a>
+          </div>
+
+          <div class="col-md-3 col-6">
+            <a href="#">Help Center</a>
+            <a href="#">Account</a>
+            <a href="#">Ways to Watch</a>
+            <a href="#">Corporate Information</a>
+          </div>
+
+          <div class="col-md-3 col-6">
+            <a href="#">Media Center</a>
+            <a href="#">Jobs</a>
+            <a href="#">Cookie Preferences</a>
+            <a href="#">Legal Notices</a>
+          </div>
+
+          <div class="col-md-3 col-6">
+            <a href="#">Terms of Use</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Only on Netflix</a>
+            <a href="#">Do Not Sell or Share My Personal Information</a>
+          </div>
+        </div>
+
+        <p class="text-secondary mt-5">
+          © 2026 Netflix Clone. All Rights Reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
