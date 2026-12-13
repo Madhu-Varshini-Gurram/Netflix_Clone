@@ -1,4 +1,4 @@
-#🎬 Netflix Clone #
+#🎬 Netflix Clone 
 
 A responsive Netflix-inspired website built using **HTML, CSS, and Bootstrap 5**. This project recreates the look and feel of Netflix with movie banners, trending movies, popular titles, continue watching sections, and a footer.
 
